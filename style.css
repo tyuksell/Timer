@@ -17,7 +17,7 @@ body {
     background: radial-gradient(circle at center, #4e4e75 0%, #51517d 100%);
     height: 100dvh;
     display: flex;
-    justify-content: flex-start;
+    justify-content: center;
     align-items: center;
     color: var(--text-color);
     overflow: hidden;
@@ -142,4 +142,5 @@ input[type=number] {
 .secondary-btn:active {
     transform: translateY(0);
     opacity: 0.8;
+
 }
